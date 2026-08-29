@@ -21,6 +21,18 @@ An interactive Power BI dashboard designed to analyze coffee shop sales performa
 - Sales by day and hour
 - Order and quantity performance
 
+  ## 💡 Key Insights
+
+- 💰 Total Sales reached $119K, generated from 25,335 orders and 36,469 items sold during the selected period.
+- 📈 Sales increased by 20.3% MoM, representing approximately +$24.1K compared with the previous month.
+- 🛒 Total Orders increased by 19.3% MoM, an increase of approximately 4.1K orders.
+- 📦 Total Quantity Sold decreased by 19.9% MoM, representing approximately 6.1K fewer items than the previous month.
+- ☕ Coffee was the top-performing product category, generating $45.97K in sales, followed by Tea ($33.36K).
+- 🏪 Hell's Kitchen was the highest-performing store location, generating approximately $40.30K, followed by Astoria ($39.48K) and Lower Manhattan ($39.16K).
+- 🥤 Barista Espresso was the highest-selling product type, generating approximately $15.56K in sales.
+- 📅 Saturday and Sunday recorded the highest daily sales, at approximately $20K each
+- ⏰ Sales were concentrated during the morning period, with hourly sales reaching approximately $15K around 10:00–11:00 AM.
+
 ## 🛠️ Tools & Technologies
 
 - Power BI
